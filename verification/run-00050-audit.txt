@@ -1,0 +1,7 @@
+========================================
+Lean Theorem Audit
+File: Research/ExactOptimalityP10/P10Main.lean
+Theorem: P10Optimality.exact_p10_global_optimality
+========================================
+'P10Optimality.exact_p10_global_optimality' depends on axioms: [propext, Classical.choice, Quot.sound]
+RESULT: PASSED (no unauthorized axioms)

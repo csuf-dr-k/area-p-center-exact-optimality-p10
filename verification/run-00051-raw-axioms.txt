@@ -1,0 +1,1 @@
+'P10Optimality.exact_p10_global_optimality' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,20 @@
+/.lake
+__pycache__/
+*.pyc
+**/.autonomy/lock
+
+# Intermediate research checkpoints
+/.autonomy/checkpoints/
+
+# Redundant original handoff archive
+/p10_exact_global_optimality_lean_handoff.zip
+
+# Lean compilation artifacts
+*.olean
+*.ilean
+*.olean.server
+*.olean.private
+*.ilean.server
+
+# Local automation event journal
+/.autonomy/events.jsonl

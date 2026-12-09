@@ -1,0 +1,5 @@
+Original repository: area-p-center-exact-optimality-p10
+Original Git commit: 6c04b5e5db7a951e07275296288cb0c6371fc322
+Export method: git archive
+Original Git history is not included.
+Verified Lean sources are unchanged.
