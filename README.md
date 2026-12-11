@@ -29,13 +29,16 @@ the Euclidean plane.
 ## Scope of the mathematical result
 
 The authoritative Lean theorem establishes exact global
-optimality for p = 10. It does not establish a formal
-Lean theorem of finite non-attainment.
+optimality for p = 10. The analytical finite-demand
+perturbation proof in [FINITE_NONATTAINMENT.md](FINITE_NONATTAINMENT.md)
+establishes that every finite demand set admits a radius strictly below
+this exact optimum. Together they prove unconditional finite nonattainment.
 
-The historical non-attainment materials under handoff/
-provide optional computational background and inputs.
-They should not be confused with the formally verified
-exact global optimality theorem.
+Finite nonattainment itself is not formalized in Lean.
+The historical exact-arithmetic exclusion certificates under `handoff/`
+are an alternative computer-assisted proof of the global lower bound.
+The final audit records their successful verification. Instructions to
+recheck the saved certificates are in `FINITE_NONATTAINMENT.md`.
 
 ## Formal Verification
 
@@ -74,7 +77,7 @@ verification commands are:
     lake env lean P10Main.lean
 
 The original compilation required approximately 90 minutes.
-The standalone build configuration has not yet been tested.
+The pinned standalone build configuration passed the reported clean-room verification of the baseline commit.
 
 
 ### Independent theorem and axiom inspection
@@ -157,8 +160,9 @@ certificate modules have been preserved without modification.
 The original research repositories and their historical Git
 commits are maintained separately and privately.
 
-Independent formal verification requires only Lean, Mathlib,
-Lake, and the supplied Lean source files. Python, commercial
+Independent formal verification of exact global optimality requires only Lean, Mathlib,
+Lake, and the supplied Lean source files. The analytical nonattainment proof
+is in `FINITE_NONATTAINMENT.md`. Python, commercial
 optimization solvers, AI systems, and custom verification
 scripts are not required.
 
@@ -175,8 +179,7 @@ for formal verification.
 The original successful compilation and axiom-audit records
 are supplied under the verification directories.
 
-Independent human mathematical review and compilation from
-a fresh clone of this curated repository remain pending.
+The baseline repository passed the reported clean-room compilation from a downloaded GitHub archive. Independent human mathematical review remains separate.
 
 ## Literature
 
@@ -198,3 +201,18 @@ Where available, the original unfiltered source manifests
 are retained under provenance/ for historical comparison.
 They may list intentionally omitted development materials.
 The active source manifests cover the retained source files.
+
+## Publication authors, citation and licensing
+
+Pawel Kalczynski and Zvi Drezner — College of Business and Economics,
+California State University-Fullerton, Fullerton, CA 92834, USA;
+Jack Brimberg — Dept. of Mathematics & Computer Science,
+Royal Military College of Canada, Kingston, ON, Canada.
+
+Please use [CITATION.cff](CITATION.cff) to cite this repository.
+Original software and formal proof sources are licensed under
+[Apache-2.0](LICENSE); original mathematical documentation under
+[CC BY 4.0](LICENSE-DOCS), subject to the scope and third-party exclusions
+in [NOTICE](NOTICE).
+
+The reported clean-room verification of the baseline commit passed; see [PROVENANCE.md](PROVENANCE.md). This is proof reverification, not a claim of complete historical certificate regeneration or independent referee review.
